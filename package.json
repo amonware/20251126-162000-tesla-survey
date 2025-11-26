@@ -1,0 +1,13 @@
+{
+  "name": "tesla-survey",
+  "version": "1.0.0",
+  "description": "테슬라는 똥차인가 설문조사",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "mysql2": "^3.6.5"
+  }
+}
